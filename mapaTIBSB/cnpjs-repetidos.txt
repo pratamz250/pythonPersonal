@@ -1,0 +1,95 @@
+RELATÓRIO DE CNPJs E RAÍZES DE CNPJ
+==========================================
+
+Linhas de dados na planilha: 2264
+Registros com CNPJ: 2264
+CNPJs completos únicos: 2264
+CNPJs completos que aparecem mais de uma vez: 0
+Ocorrências repetidas excedentes: 0
+Raízes de CNPJ identificadas: 2249
+Raízes associadas a mais de um CNPJ completo: 11
+CNPJs completos associados a essas raízes: 26
+Registros com formato de CNPJ inesperado: 0
+
+==========================================
+RAÍZES COM MAIS DE UM CNPJ COMPLETO
+==========================================
+
+1. Raiz: 04622116 | CNPJs completos distintos: 2 | Registros na planilha: 2
+   CNPJ: 04.622.116/0012-76 | Ocorrências: 1
+      Número na planilha: 90 | Razão social: ALGAR MULTIMIDIA S/A
+   CNPJ: 04.622.116/0059-30 | Ocorrências: 1
+      Número na planilha: 91 | Razão social: ALGAR MULTIMIDIA S/A
+
+2. Raiz: 71208516 | CNPJs completos distintos: 2 | Registros na planilha: 2
+   CNPJ: 71.208.516/0003-36 | Ocorrências: 1
+      Número na planilha: 93 | Razão social: ALGAR TELECOM S/A
+   CNPJ: 71.208.516/0210-90 | Ocorrências: 1
+      Número na planilha: 94 | Razão social: ALGAR TELECOM S/A
+
+3. Raiz: 40281347 | CNPJs completos distintos: 2 | Registros na planilha: 2
+   CNPJ: 40.281.347/0001-74 | Ocorrências: 1
+      Número na planilha: 186 | Razão social: AUTOTRAC COMERCIO E TELECOMUNICACOES S/A
+   CNPJ: 40.281.347/0015-70 | Ocorrências: 1
+      Número na planilha: 187 | Razão social: AUTOTRAC COMERCIO E TELECOMUNICACOES S/A
+
+4. Raiz: 05480797 | CNPJs completos distintos: 2 | Registros na planilha: 2
+   CNPJ: 05.480.797/0001-95 | Ocorrências: 1
+      Número na planilha: 717 | Razão social: FAST REFIL INFORMATICA LTDA - ME
+   CNPJ: 05.480.797/0002-76 | Ocorrências: 1
+      Número na planilha: 718 | Razão social: FAST REFIL INFORMATICA LTDA - ME
+
+5. Raiz: 11166440 | CNPJs completos distintos: 2 | Registros na planilha: 2
+   CNPJ: 11.166.440/0001-30 | Ocorrências: 1
+      Número na planilha: 960 | Razão social: INFORMIXNET INFORMATICA LTDA - ME
+   CNPJ: 11.166.440/0002-10 | Ocorrências: 1
+      Número na planilha: 961 | Razão social: INFORMIXNET INFORMATICA LTDA - ME
+
+6. Raiz: 42563692 | CNPJs completos distintos: 2 | Registros na planilha: 2
+   CNPJ: 42.563.692/0007-11 | Ocorrências: 1
+      Número na planilha: 1248 | Razão social: M.I. MONTREAL INFORMATICA S.A
+   CNPJ: 42.563.692/0018-74 | Ocorrências: 1
+      Número na planilha: 1249 | Razão social: M.I. MONTREAL INFORMATICA S.A
+
+7. Raiz: 11485641 | CNPJs completos distintos: 2 | Registros na planilha: 2
+   CNPJ: 11.485.641/0001-08 | Ocorrências: 1
+      Número na planilha: 1400 | Razão social: MR LOCACAO DE EQUIPAMENTOS DE INFORMATICA LTDA - EPP
+   CNPJ: 11.485.641/0002-80 | Ocorrências: 1
+      Número na planilha: 1401 | Razão social: MR LOCACAO DE EQUIPAMENTOS DE INFORMATICA LTDA - EPP
+
+8. Raiz: 66970229 | CNPJs completos distintos: 2 | Registros na planilha: 2
+   CNPJ: 66.970.229/0018-05 | Ocorrências: 1
+      Número na planilha: 1464 | Razão social: NEXTEL TELECOMUNICACOES LTDA.
+   CNPJ: 66.970.229/0156-01 | Ocorrências: 1
+      Número na planilha: 1465 | Razão social: NEXTEL TELECOMUNICACOES LTDA.
+
+9. Raiz: 33683111 | CNPJs completos distintos: 2 | Registros na planilha: 2
+   CNPJ: 33.683.111/0001-07 | Ocorrências: 1
+      Número na planilha: 1850 | Razão social: SERVICO FEDERAL DE PROCESSAMENTO DE DADOS (SERPRO)
+   CNPJ: 33.683.111/0002-80 | Ocorrências: 1
+      Número na planilha: 1851 | Razão social: SERVICO FEDERAL DE PROCESSAMENTO DE DADOS (SERPRO)
+
+10. Raiz: 02558157 | CNPJs completos distintos: 6 | Registros na planilha: 6
+   CNPJ: 02.558.157/0684-76 | Ocorrências: 1
+      Número na planilha: 2020 | Razão social: TELEFONICA BRASIL S.A.
+   CNPJ: 02.558.157/0685-57 | Ocorrências: 1
+      Número na planilha: 2021 | Razão social: TELEFONICA BRASIL S.A.
+   CNPJ: 02.558.157/0686-38 | Ocorrências: 1
+      Número na planilha: 2022 | Razão social: TELEFONICA BRASIL S.A.
+   CNPJ: 02.558.157/0687-19 | Ocorrências: 1
+      Número na planilha: 2023 | Razão social: TELEFONICA BRASIL S.A.
+   CNPJ: 02.558.157/0689-80 | Ocorrências: 1
+      Número na planilha: 2024 | Razão social: TELEFONICA BRASIL S.A.
+   CNPJ: 02.558.157/0725-89 | Ocorrências: 1
+      Número na planilha: 2025 | Razão social: TELEFONICA BRASIL S.A.
+
+11. Raiz: 09521936 | CNPJs completos distintos: 2 | Registros na planilha: 2
+   CNPJ: 09.521.936/0001-32 | Ocorrências: 1
+      Número na planilha: 2188 | Razão social: VSLINK COMUNICACAO E MULTIMIDIA LTDA - ME
+   CNPJ: 09.521.936/0002-13 | Ocorrências: 1
+      Número na planilha: 2189 | Razão social: VSLINK COMUNICACAO E MULTIMIDIA LTDA - ME
+
+==========================================
+CNPJs COMPLETOS REPETIDOS
+==========================================
+Nenhum CNPJ completo repetido foi encontrado.
